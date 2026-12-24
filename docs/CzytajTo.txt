@@ -1,0 +1,31 @@
+StormTest 0.1 - program testowy klienta poczty StormBOX Amiga
+=============================================================
+
+Sprawdza na Twojej Amidze cztery rzeczy: okno w motywie Retro, polskie
+litery, baze SQLite i szyfrowane polaczenie z Gmailem.
+
+Wymagania: AmigaOS 3.2, procesor 68020 lub lepszy, MUI, AmiSSL 5 lub 6,
+dzialajace polaczenie z internetem i dobrze ustawiony zegar.
+
+1. Uruchom StormTest z Workbencha.
+   Sprawdz, czy w naglowku widac napis "Zazolc gesla jazn" z polskimi
+   literami. Przycisk "Rozmiar" powieksza wszystko dwa razy.
+
+2. Nacisnij "Test bazy". Program zapisuje i kasuje probna baze obok siebie.
+
+3. Wpisz adres Gmail i haslo aplikacji (16 liter), nacisnij "Polacz".
+   Haslo aplikacji utworzysz na komputerze:
+       https://myaccount.google.com/apppasswords
+   Konto musi miec wlaczona weryfikacje dwuetapowa.
+   Program tylko czyta: nie zmienia i nie kasuje zadnej wiadomosci.
+   Hasla nie zapisuje.
+
+4. Nacisnij "Zapisz raport". Plik StormTest-raport.txt powstanie obok
+   programu. Nie ma w nim adresu, hasla ani tresci poczty.
+
+Gdy okno sie nie otworzy, uruchom w Shellu:
+       stormtest-cli
+albo samo okno motywu, bez MUI:
+       stormtest-cli WINDOW
+
+Czcionka: VT323 (licencja OFL, plik VT323-OFL.txt).
